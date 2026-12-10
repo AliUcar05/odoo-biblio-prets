@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_biblio_copy_user,biblio.copy.user,model_biblio_copy,base.group_user,1,1,1,1
+access_biblio_loan_user,biblio.loan.user,model_biblio_loan,base.group_user,1,1,1,1
+access_biblio_loan_wizard_user,biblio.loan.wizard.user,model_biblio_loan_wizard,base.group_user,1,1,1,1

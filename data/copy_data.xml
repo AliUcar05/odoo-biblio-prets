@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="copy_1" model="biblio.copy">
+        <field name="name">Objectif Lune — ex. 1</field>
+    </record>
+    <record id="copy_2" model="biblio.copy">
+        <field name="name">Objectif Lune — ex. 2</field>
+    </record>
+    <record id="copy_3" model="biblio.copy">
+        <field name="name">Le Petit Prince — ex. 1</field>
+    </record>
+    <record id="copy_4" model="biblio.copy">
+        <field name="name">L'Étranger — ex. 1</field>
+        <field name="state">repair</field>
+    </record>
+</odoo>

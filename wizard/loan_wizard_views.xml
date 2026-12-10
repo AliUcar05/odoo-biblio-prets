@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="biblio_loan_wizard_form" model="ir.ui.view">
+        <field name="name">biblio.loan.wizard.form</field>
+        <field name="model">biblio.loan.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Prêter des exemplaires">
+                <group>
+                    <field name="partner_id"/>
+                    <field name="start_date"/>
+                    <field name="end_date"/>
+                    <field name="copy_ids" widget="many2many_tags"/>
+                </group>
+                <footer>
+                    <button name="action_loan" type="object" string="Prêter" class="btn-primary"/>
+                    <button special="cancel" string="Annuler"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="biblio_loan_wizard_action" model="ir.actions.act_window">
+        <field name="name">Prêter</field>
+        <field name="res_model">biblio.loan.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="biblio_loan_wizard_form"/>
+        <field name="target">new</field>
+        <field name="binding_model_id" ref="model_biblio_copy"/>
+        <field name="binding_view_types">list</field>
+    </record>
+</odoo>
